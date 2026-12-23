@@ -1,0 +1,14 @@
+{
+  "name": "tally-mcp-server",
+  "version": "1.0.0",
+  "description": "Local MCP server that reads and creates Tally forms.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "private": true
+}
