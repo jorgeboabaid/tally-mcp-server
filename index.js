@@ -15,7 +15,7 @@ import {
 } from "@modelcontextprotocol/sdk/types.js";
 import { randomUUID } from "node:crypto";
 
-const API_BASE = process.env.TALLY_API_BASE || "https://api.tally.so";
+const API_BASE = "https://api.tally.so"; // fixo: a chave só segue para o Tally
 const API_KEY = process.env.TALLY_API_KEY;
 
 if (!API_KEY) {
