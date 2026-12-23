@@ -1,6 +1,6 @@
 # Tally MCP server
 
-A small server that lets an AI assistant read and create forms in [Tally](https://tally.so) through Tally's official API. It uses the Model Context Protocol (MCP), so it works with any assistant that supports it.
+A small server that lets an AI assistant read and create forms in [Tally](https://tally.so) through Tally's official API. It uses the Model Context Protocol (MCP), so it works with assistants that can run a local MCP server.
 
 I built it because I make forms for my company and got tired of clicking through the editor for each question.
 
