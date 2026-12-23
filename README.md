@@ -1,5 +1,7 @@
 # Tally MCP server
 
+[![Tests](https://github.com/jorgeboabaid/tally-mcp-server/actions/workflows/test.yml/badge.svg)](https://github.com/jorgeboabaid/tally-mcp-server/actions/workflows/test.yml)
+
 A small server that lets an AI assistant read and create forms in [Tally](https://tally.so) through Tally's official API. It uses the Model Context Protocol (MCP), so it works with assistants that can run a local MCP server.
 
 I built it because I make forms for my company and got tired of clicking through the editor for each question.
